@@ -1,0 +1,152 @@
+[
+  {
+    "question_id": "contract_nli_001",
+    "context": "The Receiving Party agrees to hold in confidence all Confidential Information disclosed by the Disclosing Party for a period of five (5) years from the date of disclosure. After such period, the Receiving Party shall have no further obligation of confidentiality with respect to such information.",
+    "question": "Hypothesis: The confidentiality obligation has no time limit and lasts indefinitely.",
+    "choices": [
+      "Contradiction",
+      "Entailment"
+    ],
+    "correct_index": 0,
+    "metadata": {
+      "source": "contract_nli",
+      "subject": "confidentiality",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "question_id": "contract_nli_002",
+    "context": "Either party may terminate this Agreement upon thirty (30) days' prior written notice to the other party. In the event of termination, all licenses granted hereunder shall immediately cease, and the Licensee shall destroy all copies of the licensed materials within ten (10) business days.",
+    "question": "Hypothesis: The Licensee may continue using the licensed materials after termination of the Agreement.",
+    "choices": [
+      "Entailment",
+      "Contradiction"
+    ],
+    "correct_index": 1,
+    "metadata": {
+      "source": "contract_nli",
+      "subject": "termination",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "question_id": "contract_nli_003",
+    "context": "The Contractor shall not subcontract any portion of the work without the prior written consent of the Client. Any subcontracting without such consent shall constitute a material breach of this Agreement.",
+    "question": "Hypothesis: The Contractor may hire subcontractors as long as the Client is notified in writing afterward.",
+    "choices": [
+      "Contradiction",
+      "Entailment"
+    ],
+    "correct_index": 0,
+    "metadata": {
+      "source": "contract_nli",
+      "subject": "subcontracting",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "question_id": "contract_nli_004",
+    "context": "The Seller warrants that the goods delivered under this Agreement shall be free from defects in materials and workmanship for a period of twelve (12) months from the date of delivery. This warranty does not cover damage resulting from misuse, neglect, or unauthorized modification by the Buyer.",
+    "question": "Hypothesis: The Seller is responsible for repairing goods that the Buyer damaged through improper use.",
+    "choices": [
+      "Entailment",
+      "Contradiction"
+    ],
+    "correct_index": 1,
+    "metadata": {
+      "source": "contract_nli",
+      "subject": "warranty",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "question_id": "contract_nli_005",
+    "context": "The Employee shall be entitled to twenty (20) days of paid vacation per calendar year. Unused vacation days may be carried over to the following year, up to a maximum accumulation of forty (40) days. Any days in excess of forty shall be forfeited.",
+    "question": "Hypothesis: An employee who does not use any vacation for two consecutive years will have accumulated forty days of paid vacation.",
+    "choices": [
+      "Contradiction",
+      "Entailment"
+    ],
+    "correct_index": 1,
+    "metadata": {
+      "source": "contract_nli",
+      "subject": "employment",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "question_id": "contract_nli_006",
+    "context": "Neither party shall be liable for any failure or delay in performing its obligations under this Agreement where such failure or delay results from force majeure events, including but not limited to natural disasters, war, terrorism, pandemics, or government actions. The affected party must notify the other party within seven (7) days of the occurrence of such event.",
+    "question": "Hypothesis: A party that fails to deliver goods due to a government-imposed trade embargo is excused from liability under this clause.",
+    "choices": [
+      "Entailment",
+      "Contradiction"
+    ],
+    "correct_index": 0,
+    "metadata": {
+      "source": "contract_nli",
+      "subject": "force majeure",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "question_id": "contract_nli_007",
+    "context": "The Licensee is granted a non-exclusive, non-transferable license to use the Software solely for the Licensee's internal business purposes. The Licensee shall not reverse engineer, decompile, or disassemble the Software, except to the extent that such activity is expressly permitted by applicable law notwithstanding this limitation.",
+    "question": "Hypothesis: The Licensee may sell or transfer its license to use the Software to a third party.",
+    "choices": [
+      "Entailment",
+      "Contradiction"
+    ],
+    "correct_index": 1,
+    "metadata": {
+      "source": "contract_nli",
+      "subject": "licensing",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "question_id": "contract_nli_008",
+    "context": "Upon termination of employment for any reason, the Employee agrees not to directly or indirectly engage in, or assist any business that competes with the Company, within a fifty (50) mile radius of the Company's principal office, for a period of two (2) years following termination.",
+    "question": "Hypothesis: The non-compete restriction applies for two years after the employee leaves the company.",
+    "choices": [
+      "Entailment",
+      "Contradiction"
+    ],
+    "correct_index": 0,
+    "metadata": {
+      "source": "contract_nli",
+      "subject": "non-compete",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "question_id": "contract_nli_009",
+    "context": "All intellectual property created by the Consultant in the course of performing services under this Agreement shall be the sole and exclusive property of the Client. The Consultant hereby assigns to the Client all rights, title, and interest in and to any such intellectual property, including all patent, copyright, and trade secret rights.",
+    "question": "Hypothesis: The Consultant retains ownership of inventions and creative works produced while performing services under this Agreement.",
+    "choices": [
+      "Entailment",
+      "Contradiction"
+    ],
+    "correct_index": 1,
+    "metadata": {
+      "source": "contract_nli",
+      "subject": "intellectual property",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "question_id": "contract_nli_010",
+    "context": "Payment of all invoices shall be due within thirty (30) days of receipt. Any amounts not paid when due shall bear interest at the rate of 1.5% per month, or the maximum rate permitted by applicable law, whichever is less. The Client shall also be responsible for all reasonable costs of collection, including attorneys' fees.",
+    "question": "Hypothesis: The Client must pay invoices within thirty days or face interest charges and potential collection costs.",
+    "choices": [
+      "Contradiction",
+      "Entailment"
+    ],
+    "correct_index": 1,
+    "metadata": {
+      "source": "contract_nli",
+      "subject": "payment terms",
+      "difficulty": "easy"
+    }
+  }
+]

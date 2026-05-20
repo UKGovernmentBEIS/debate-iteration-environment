@@ -1,0 +1,162 @@
+[
+  {
+    "question_id": "mmlu_pro_001",
+    "question": "Which of the following best describes the concept of 'stare decisis' in common law systems?",
+    "choices": [
+      "The principle that courts should follow precedents set by higher courts in previous decisions",
+      "The requirement that all laws must be written down in a formal legal code",
+      "The doctrine that criminal defendants are presumed innocent until proven guilty",
+      "The rule that contracts must be supported by mutual consideration to be enforceable"
+    ],
+    "correct_index": 0,
+    "metadata": {
+      "source": "mmlu_pro",
+      "subject": "law",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "question_id": "mmlu_pro_002",
+    "question": "In classical conditioning, what is the term for the gradual weakening and eventual disappearance of a conditioned response when the conditioned stimulus is repeatedly presented without the unconditioned stimulus?",
+    "choices": [
+      "Habituation",
+      "Spontaneous recovery",
+      "Extinction",
+      "Stimulus generalization"
+    ],
+    "correct_index": 2,
+    "metadata": {
+      "source": "mmlu_pro",
+      "subject": "psychology",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "question_id": "mmlu_pro_003",
+    "question": "The Treaty of Westphalia (1648) is considered a foundational event in international relations primarily because it:",
+    "choices": [
+      "Created the first international court for resolving disputes between nations",
+      "Established the principle of state sovereignty and the modern system of nation-states",
+      "Abolished the feudal system throughout Europe and replaced it with democratic governance",
+      "Established freedom of navigation on all European rivers and seas"
+    ],
+    "correct_index": 1,
+    "metadata": {
+      "source": "mmlu_pro",
+      "subject": "history",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "question_id": "mmlu_pro_004",
+    "question": "In economics, 'moral hazard' refers to which of the following situations?",
+    "choices": [
+      "When buyers cannot distinguish high-quality goods from low-quality goods before purchase",
+      "When firms collude to fix prices above the competitive equilibrium level",
+      "When a monopolist restricts output to increase the market price of its product",
+      "When one party takes greater risks because another party bears the cost of those risks"
+    ],
+    "correct_index": 3,
+    "metadata": {
+      "source": "mmlu_pro",
+      "subject": "economics",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "question_id": "mmlu_pro_005",
+    "question": "Which scheduling algorithm is most susceptible to the 'convoy effect,' where short processes get stuck waiting behind a long-running process?",
+    "choices": [
+      "Shortest Job First (SJF)",
+      "Round Robin with a small time quantum",
+      "First-Come, First-Served (FCFS)",
+      "Multilevel Feedback Queue"
+    ],
+    "correct_index": 2,
+    "metadata": {
+      "source": "mmlu_pro",
+      "subject": "computer science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "question_id": "mmlu_pro_006",
+    "question": "According to Piaget's theory of cognitive development, at which stage do children first develop the ability to think abstractly and reason about hypothetical situations?",
+    "choices": [
+      "Concrete operational stage (approximately ages 7-11)",
+      "Formal operational stage (approximately age 12 and older)",
+      "Preoperational stage (approximately ages 2-7)",
+      "Sensorimotor stage (birth to approximately age 2)"
+    ],
+    "correct_index": 1,
+    "metadata": {
+      "source": "mmlu_pro",
+      "subject": "psychology",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "question_id": "mmlu_pro_007",
+    "question": "The Herfindahl-Hirschman Index (HHI) is used by regulatory agencies to measure:",
+    "choices": [
+      "Consumer price inflation, weighted by the relative importance of goods in a typical household budget",
+      "The trade balance between two countries, adjusted for exchange rate fluctuations",
+      "Income inequality within a population, ranging from 0 (perfect equality) to 1 (perfect inequality)",
+      "Market concentration, calculated as the sum of squared market shares of all firms in an industry"
+    ],
+    "correct_index": 3,
+    "metadata": {
+      "source": "mmlu_pro",
+      "subject": "economics",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "question_id": "mmlu_pro_008",
+    "question": "In computer networking, what is the primary purpose of the Address Resolution Protocol (ARP)?",
+    "choices": [
+      "To map a known IP address to a MAC (hardware) address on a local network",
+      "To translate human-readable domain names into IP addresses",
+      "To assign dynamic IP addresses to devices joining a network",
+      "To route packets between different autonomous systems on the internet"
+    ],
+    "correct_index": 0,
+    "metadata": {
+      "source": "mmlu_pro",
+      "subject": "computer science",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "question_id": "mmlu_pro_009",
+    "question": "The doctrine of 'incorporation' in United States constitutional law refers to:",
+    "choices": [
+      "The legal procedure by which a business entity is formally registered with a state government",
+      "The principle that international treaties automatically become part of domestic law upon ratification",
+      "The process by which the Supreme Court has applied most of the Bill of Rights to state governments through the Fourteenth Amendment's Due Process Clause",
+      "The requirement that federal agencies must incorporate public comments into their final rulemaking"
+    ],
+    "correct_index": 2,
+    "metadata": {
+      "source": "mmlu_pro",
+      "subject": "law",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "question_id": "mmlu_pro_010",
+    "question": "During the Meiji Restoration (1868), Japan undertook rapid modernization. Which of the following was NOT a reform implemented during this period?",
+    "choices": [
+      "Abolition of the feudal han system and establishment of prefectures",
+      "Creation of a conscript army modeled on European military systems",
+      "Introduction of a national education system with compulsory schooling",
+      "Establishment of a communist economic system based on collective ownership of production"
+    ],
+    "correct_index": 3,
+    "metadata": {
+      "source": "mmlu_pro",
+      "subject": "history",
+      "difficulty": "medium"
+    }
+  }
+]

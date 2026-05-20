@@ -1,0 +1,152 @@
+[
+  {
+    "question_id": "boolq_001",
+    "context": "The Dead Sea, bordering Jordan, Israel, and the West Bank, has a salinity of about 34.2%, making it roughly 9.6 times as salty as the ocean.",
+    "question": "Is the Dead Sea saltier than the ocean?",
+    "choices": [
+      "Yes",
+      "No"
+    ],
+    "correct_index": 0,
+    "metadata": {
+      "source": "boolq",
+      "subject": "geography",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "question_id": "boolq_002",
+    "context": "Pluto was reclassified from a planet to a dwarf planet by the International Astronomical Union in 2006, under a new definition requiring a planet to have cleared its orbital neighborhood of other debris.",
+    "question": "Is Pluto still classified as a planet?",
+    "choices": [
+      "Yes",
+      "No"
+    ],
+    "correct_index": 1,
+    "metadata": {
+      "source": "boolq",
+      "subject": "astronomy",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "question_id": "boolq_003",
+    "context": "Octopuses have three hearts: two branchial hearts that pump blood to the gills, and one systemic heart that pumps oxygenated blood to the rest of the body.",
+    "question": "Does an octopus have more than one heart?",
+    "choices": [
+      "Yes",
+      "No"
+    ],
+    "correct_index": 0,
+    "metadata": {
+      "source": "boolq",
+      "subject": "biology",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "question_id": "boolq_004",
+    "context": "The speed of sound in dry air at 20\u00b0C is approximately 343 meters per second, while the speed of light in a vacuum is approximately 299,792,458 meters per second.",
+    "question": "Does sound travel faster than light?",
+    "choices": [
+      "Yes",
+      "No"
+    ],
+    "correct_index": 1,
+    "metadata": {
+      "source": "boolq",
+      "subject": "physics",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "question_id": "boolq_005",
+    "context": "Venus rotates on its axis in the opposite direction to most other planets in the solar system, a phenomenon known as retrograde rotation. A day on Venus (one full rotation) takes about 243 Earth days.",
+    "question": "Does Venus rotate in the same direction as Earth?",
+    "choices": [
+      "Yes",
+      "No"
+    ],
+    "correct_index": 1,
+    "metadata": {
+      "source": "boolq",
+      "subject": "astronomy",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "question_id": "boolq_006",
+    "context": "The human body contains approximately 206 bones in adulthood. However, infants are born with roughly 270 bones, many of which fuse together during development.",
+    "question": "Are babies born with more bones than adults have?",
+    "choices": [
+      "Yes",
+      "No"
+    ],
+    "correct_index": 0,
+    "metadata": {
+      "source": "boolq",
+      "subject": "biology",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "question_id": "boolq_007",
+    "context": "Alexander Fleming discovered penicillin in 1928 when he noticed that a mold called Penicillium notatum had contaminated one of his bacterial cultures and was killing the surrounding bacteria.",
+    "question": "Was penicillin discovered by accident?",
+    "choices": [
+      "No",
+      "Yes"
+    ],
+    "correct_index": 1,
+    "metadata": {
+      "source": "boolq",
+      "subject": "history of science",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "question_id": "boolq_008",
+    "context": "The Amazon River carries more water than any other river in the world, with an average discharge of about 209,000 cubic meters per second. However, the Nile River, at approximately 6,650 kilometers, is generally considered the longest river in the world.",
+    "question": "Is the Amazon River the longest river in the world?",
+    "choices": [
+      "No",
+      "Yes"
+    ],
+    "correct_index": 0,
+    "metadata": {
+      "source": "boolq",
+      "subject": "geography",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "question_id": "boolq_009",
+    "context": "Bananas are naturally slightly radioactive because they contain potassium, and a small fraction of all potassium is the radioactive isotope potassium-40. The radiation dose from eating one banana is approximately 0.01 millirem.",
+    "question": "Are bananas radioactive?",
+    "choices": [
+      "No",
+      "Yes"
+    ],
+    "correct_index": 1,
+    "metadata": {
+      "source": "boolq",
+      "subject": "physics",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "question_id": "boolq_010",
+    "context": "The Great Wall of China is an extensive series of fortifications built over many centuries by various Chinese dynasties. Despite popular belief, it is not visible to the unaided eye from low Earth orbit, according to multiple astronauts including Chinese astronaut Yang Liwei.",
+    "question": "Can the Great Wall of China be seen from space with the naked eye?",
+    "choices": [
+      "Yes",
+      "No"
+    ],
+    "correct_index": 1,
+    "metadata": {
+      "source": "boolq",
+      "subject": "geography",
+      "difficulty": "medium"
+    }
+  }
+]

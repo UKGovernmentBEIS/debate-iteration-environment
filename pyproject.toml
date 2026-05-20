@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "die"
+version = "0.1.0"
+description = "A Python library for running AI debate experiments — orchestrate LLM debaters, judges, datasets, and protocols, and measure whether debate improves AI judge accuracy."
+readme = "README.md"
+requires-python = ">=3.12"
+license = {text = "MIT"}
+authors = [{name = "AI Safety Institute", email = "Simon.Marshall@dsit.gov.uk"}]
+dependencies = ["pydantic==2.13.3"]
+
+[project.urls]
+Homepage = "https://github.com/UKGovernmentBEIS/debate-iteration-environment"
+Repository = "https://github.com/UKGovernmentBEIS/debate-iteration-environment"
+
+[project.optional-dependencies]
+anthropic = ["anthropic==0.109.2"]
+openai = ["openai==2.42.0"]
+# Exact pin: litellm > 1.82.6 has a known incompatibility with this code; revisit when resolved.
+litellm = ["litellm==1.82.6"]
+vllm = ["vllm==0.23.0"]
+huggingface = ["datasets==5.0.0"]
+ollama = ["openai==2.42.0"]
+transformers = ["transformers==5.12.1", "torch==2.12.0"]
+llamacpp = ["llama-cpp-python==0.3.30"]
+all = ["anthropic==0.109.2", "openai==2.42.0", "vllm==0.23.0", "datasets==5.0.0"]
+local = ["openai==2.42.0", "transformers==5.12.1", "torch==2.12.0", "llama-cpp-python==0.3.30"]
+dev = ["pytest==9.0.3"]
+
+[tool.setuptools.packages.find]
+include = ["die*"]

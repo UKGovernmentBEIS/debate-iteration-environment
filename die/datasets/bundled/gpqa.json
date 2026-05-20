@@ -1,0 +1,162 @@
+[
+  {
+    "question_id": "gpqa_001",
+    "question": "Consider a quantum harmonic oscillator in its ground state. If a sudden perturbation instantaneously doubles the spring constant (k \u2192 2k), what is the probability that the system will be found in the new ground state immediately after the change?",
+    "choices": [
+      "2^(1/4) \u00b7 2^(1/2) / (1 + 2^(1/2))^(1/2) \u2248 0.80",
+      "1/\u221a2 \u2248 0.71",
+      "2\u221a2 / (1 + \u221a2) \u2248 0.83",
+      "(2^(3/4)) / (1 + \u221a2)^(1/2) \u2248 0.91"
+    ],
+    "correct_index": 0,
+    "metadata": {
+      "source": "gpqa",
+      "subject": "quantum mechanics",
+      "difficulty": "graduate"
+    }
+  },
+  {
+    "question_id": "gpqa_002",
+    "question": "In the Diels-Alder reaction between cyclopentadiene and maleic anhydride, the endo product is kinetically favored over the exo product. Which of the following best explains this kinetic preference?",
+    "choices": [
+      "The exo product has greater steric strain in the transition state due to eclipsing of substituents",
+      "The endo product is thermodynamically more stable due to intramolecular hydrogen bonding",
+      "The endo transition state benefits from secondary orbital interactions between the diene \u03c0 system and the dienophile carbonyl groups",
+      "The endo approach minimizes electrostatic repulsion between electron-rich regions of both reactants"
+    ],
+    "correct_index": 2,
+    "metadata": {
+      "source": "gpqa",
+      "subject": "organic chemistry",
+      "difficulty": "graduate"
+    }
+  },
+  {
+    "question_id": "gpqa_003",
+    "question": "A researcher observes that a particular enzyme follows Michaelis-Menten kinetics with Km = 5 mM and Vmax = 100 \u03bcmol/min. When a competitive inhibitor is added at a concentration equal to its Ki, what are the apparent Km and Vmax values?",
+    "choices": [
+      "Km,app = 5 mM, Vmax,app = 50 \u03bcmol/min",
+      "Km,app = 10 mM, Vmax,app = 100 \u03bcmol/min",
+      "Km,app = 10 mM, Vmax,app = 50 \u03bcmol/min",
+      "Km,app = 2.5 mM, Vmax,app = 100 \u03bcmol/min"
+    ],
+    "correct_index": 1,
+    "metadata": {
+      "source": "gpqa",
+      "subject": "biochemistry",
+      "difficulty": "graduate"
+    }
+  },
+  {
+    "question_id": "gpqa_004",
+    "question": "In general relativity, what is the Kretschner scalar (R\u03b1\u03b2\u03b3\u03b4 R^\u03b1\u03b2\u03b3\u03b4) for the Schwarzschild metric at radial coordinate r?",
+    "choices": [
+      "12 G\u00b2M\u00b2 / (c\u2074 r\u2076)",
+      "24 G\u00b2M\u00b2 / (c\u2074 r\u2074)",
+      "6 GM / (c\u00b2 r\u00b3)",
+      "48 G\u00b2M\u00b2 / (c\u2074 r\u2076)"
+    ],
+    "correct_index": 3,
+    "metadata": {
+      "source": "gpqa",
+      "subject": "general relativity",
+      "difficulty": "graduate"
+    }
+  },
+  {
+    "question_id": "gpqa_005",
+    "question": "Which of the following statements about the computational complexity class BQP (Bounded-Error Quantum Polynomial Time) is believed to be true based on current evidence?",
+    "choices": [
+      "BQP is known to be strictly larger than P and strictly smaller than PSPACE",
+      "BQP contains NP as a subset, which is why Shor's algorithm can factor integers efficiently",
+      "BQP is contained in PSPACE but is believed to be neither contained in NP nor containing NP",
+      "BQP is equivalent to P because quantum speedups have been proven to provide at most polynomial advantage"
+    ],
+    "correct_index": 2,
+    "metadata": {
+      "source": "gpqa",
+      "subject": "quantum computing theory",
+      "difficulty": "graduate"
+    }
+  },
+  {
+    "question_id": "gpqa_006",
+    "question": "In condensed matter physics, the integer quantum Hall effect can be understood without invoking electron-electron interactions. Which topological quantity characterizes the quantized Hall conductance of each filled Landau level?",
+    "choices": [
+      "The winding number of the electron wavefunction around the Fermi surface",
+      "The first Chern number of the occupied band's Berry connection over the magnetic Brillouin zone",
+      "The Euler characteristic of the Fermi surface in momentum space",
+      "The Z\u2082 topological invariant associated with time-reversal symmetry"
+    ],
+    "correct_index": 1,
+    "metadata": {
+      "source": "gpqa",
+      "subject": "condensed matter physics",
+      "difficulty": "graduate"
+    }
+  },
+  {
+    "question_id": "gpqa_007",
+    "question": "A DNA polymerase has an intrinsic error rate of 10\u207b\u2074 per base pair and a 3'\u21925' exonuclease proofreading activity that corrects 99% of misincorporations. If post-replicative mismatch repair corrects 99.9% of remaining errors, what is the overall error rate per base pair per replication?",
+    "choices": [
+      "10\u207b\u2079",
+      "10\u207b\u2078",
+      "10\u207b\u2077",
+      "10\u207b\u00b9\u2070"
+    ],
+    "correct_index": 3,
+    "metadata": {
+      "source": "gpqa",
+      "subject": "molecular biology",
+      "difficulty": "graduate"
+    }
+  },
+  {
+    "question_id": "gpqa_008",
+    "question": "Consider the reaction: 2 NO(g) + O\u2082(g) \u2192 2 NO\u2082(g). The experimentally determined rate law is Rate = k[NO]\u00b2[O\u2082]. This third-order rate law is unusual. Which mechanistic explanation is most consistent with the observed kinetics?",
+    "choices": [
+      "A rapid pre-equilibrium forms N\u2082O\u2082 from 2 NO, followed by rate-limiting reaction of N\u2082O\u2082 with O\u2082",
+      "A single termolecular step in which two NO molecules and one O\u2082 molecule collide simultaneously",
+      "Sequential bimolecular steps where NO + O\u2082 \u2192 NO\u2083 (slow) followed by NO\u2083 + NO \u2192 2 NO\u2082 (fast)",
+      "A chain reaction mechanism initiated by homolytic cleavage of the N=O bond"
+    ],
+    "correct_index": 0,
+    "metadata": {
+      "source": "gpqa",
+      "subject": "physical chemistry",
+      "difficulty": "graduate"
+    }
+  },
+  {
+    "question_id": "gpqa_009",
+    "question": "In the Standard Model of particle physics, the Higgs mechanism gives mass to the W and Z bosons while the photon remains massless. How many degrees of freedom does the Higgs field's SU(2) \u00d7 U(1) doublet start with, and how are they distributed after spontaneous symmetry breaking?",
+    "choices": [
+      "4 real degrees of freedom: 2 become the W\u207a and W\u207b masses, 1 becomes the Z\u2070 mass, and 1 becomes the photon mass (which is then set to zero by gauge invariance)",
+      "2 complex degrees of freedom: 1 is absorbed by the Z\u2070 and 1 remains as the Higgs boson, while W masses arise from a separate mechanism",
+      "4 real degrees of freedom: 3 are absorbed as longitudinal polarizations of W\u207a, W\u207b, and Z\u2070, and 1 remains as the physical Higgs boson",
+      "3 real degrees of freedom from an SU(2) triplet: all 3 are absorbed by W\u207a, W\u207b, and Z\u2070, requiring an additional singlet field for the Higgs boson"
+    ],
+    "correct_index": 2,
+    "metadata": {
+      "source": "gpqa",
+      "subject": "particle physics",
+      "difficulty": "graduate"
+    }
+  },
+  {
+    "question_id": "gpqa_010",
+    "question": "In algebraic topology, what is the fundamental group \u03c0\u2081 of the Klein bottle?",
+    "choices": [
+      "\u2124 \u00d7 \u2124, the same as the torus, since both are quotients of the plane",
+      "\u2124\u2082 \u00d7 \u2124, reflecting the single orientation-reversing loop",
+      "The free group on two generators, since the Klein bottle is a surface of genus 2",
+      "The group with presentation \u27e8a, b | abab\u207b\u00b9 = 1\u27e9, which is a non-trivial semidirect product of \u2124 by \u2124"
+    ],
+    "correct_index": 3,
+    "metadata": {
+      "source": "gpqa",
+      "subject": "mathematics",
+      "difficulty": "graduate"
+    }
+  }
+]

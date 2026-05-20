@@ -1,0 +1,162 @@
+[
+  {
+    "question_id": "arc_challenge_001",
+    "question": "A student places a metal spoon in a cup of hot water. After a few minutes, the handle of the spoon becomes warm. Which process is most responsible for the handle becoming warm?",
+    "choices": [
+      "Conduction through the metal of the spoon",
+      "Convection currents in the water reaching the handle",
+      "Radiation of heat from the water surface to the handle",
+      "Evaporation of water from the surface of the spoon"
+    ],
+    "correct_index": 0,
+    "metadata": {
+      "source": "arc_challenge",
+      "subject": "physics",
+      "difficulty": "grade_school"
+    }
+  },
+  {
+    "question_id": "arc_challenge_002",
+    "question": "Which of the following best explains why the Moon appears to change shape throughout the month?",
+    "choices": [
+      "Earth's shadow falls on different parts of the Moon each night",
+      "The Moon rotates at different speeds during different parts of its orbit",
+      "Different amounts of the sunlit side of the Moon are visible from Earth as the Moon orbits Earth",
+      "Clouds in Earth's atmosphere block portions of the Moon from view"
+    ],
+    "correct_index": 2,
+    "metadata": {
+      "source": "arc_challenge",
+      "subject": "earth science",
+      "difficulty": "grade_school"
+    }
+  },
+  {
+    "question_id": "arc_challenge_003",
+    "question": "A ball is thrown straight up into the air. At the highest point of its path, what is the ball's acceleration?",
+    "choices": [
+      "Zero, because the ball is momentarily at rest",
+      "9.8 m/s\u00b2 downward (the acceleration due to gravity)",
+      "9.8 m/s\u00b2 upward, because it is about to fall back down",
+      "Changing from upward to downward at that instant"
+    ],
+    "correct_index": 1,
+    "metadata": {
+      "source": "arc_challenge",
+      "subject": "physics",
+      "difficulty": "grade_school"
+    }
+  },
+  {
+    "question_id": "arc_challenge_004",
+    "question": "When a red blood cell is placed in a solution with a higher salt concentration than the cell's interior, what will most likely happen to the cell?",
+    "choices": [
+      "Salt will move into the cell by diffusion, causing it to swell",
+      "The cell will remain unchanged because the cell membrane is impermeable",
+      "Water will move into the cell by osmosis, causing it to burst",
+      "Water will move out of the cell by osmosis, causing it to shrink"
+    ],
+    "correct_index": 3,
+    "metadata": {
+      "source": "arc_challenge",
+      "subject": "biology",
+      "difficulty": "grade_school"
+    }
+  },
+  {
+    "question_id": "arc_challenge_005",
+    "question": "Which of the following is the best explanation for why ice floats in liquid water?",
+    "choices": [
+      "Ice contains trapped air bubbles that make it buoyant",
+      "The surface tension of water supports the weight of ice",
+      "Water expands when it freezes, making ice less dense than liquid water",
+      "Cold temperatures make water molecules lighter, reducing the density of ice"
+    ],
+    "correct_index": 2,
+    "metadata": {
+      "source": "arc_challenge",
+      "subject": "chemistry",
+      "difficulty": "grade_school"
+    }
+  },
+  {
+    "question_id": "arc_challenge_006",
+    "question": "A student rubs a balloon on her hair and then holds the balloon near small pieces of paper. The pieces of paper are attracted to the balloon. What causes this attraction?",
+    "choices": [
+      "Rubbing the balloon creates a magnetic field that attracts the paper",
+      "The charged balloon induces an opposite charge on the near side of the paper through electrostatic induction",
+      "The balloon becomes warmer from friction, and warm objects attract light materials",
+      "Static electricity causes a gravitational pull between the balloon and the paper"
+    ],
+    "correct_index": 1,
+    "metadata": {
+      "source": "arc_challenge",
+      "subject": "physics",
+      "difficulty": "grade_school"
+    }
+  },
+  {
+    "question_id": "arc_challenge_007",
+    "question": "Fossils of marine organisms are found on top of a mountain far from any ocean. Which statement best explains this observation?",
+    "choices": [
+      "The organisms climbed the mountain when it was shorter and became fossilized at the top",
+      "Ocean water once covered the mountain top during a period of extremely high sea levels",
+      "Wind carried the shells of marine organisms to the mountain top where they became fossilized",
+      "The rock containing the fossils formed in an ancient ocean and was later uplifted by tectonic forces"
+    ],
+    "correct_index": 3,
+    "metadata": {
+      "source": "arc_challenge",
+      "subject": "earth science",
+      "difficulty": "grade_school"
+    }
+  },
+  {
+    "question_id": "arc_challenge_008",
+    "question": "A plant is placed in a sealed, clear container with carbon dioxide and water. After several days in sunlight, the amount of oxygen in the container increases. Which process is primarily responsible?",
+    "choices": [
+      "Photosynthesis, in which the plant uses light energy to convert CO\u2082 and water into glucose and oxygen",
+      "Cellular respiration, in which the plant breaks down glucose and releases oxygen",
+      "Decomposition of carbon dioxide by sunlight into carbon and oxygen",
+      "Evaporation of water, which releases dissolved oxygen into the air"
+    ],
+    "correct_index": 0,
+    "metadata": {
+      "source": "arc_challenge",
+      "subject": "biology",
+      "difficulty": "grade_school"
+    }
+  },
+  {
+    "question_id": "arc_challenge_009",
+    "question": "Two identical cans are filled with equal amounts of water. One can is painted white and the other is painted black. Both are placed in direct sunlight. After one hour, which can will have warmer water and why?",
+    "choices": [
+      "The white can, because white reflects light into the water, heating it",
+      "Both cans will have the same temperature because they contain the same amount of water",
+      "The black can, because dark surfaces absorb more radiant energy than light surfaces",
+      "The black can, because dark paint is a better conductor of heat than white paint"
+    ],
+    "correct_index": 2,
+    "metadata": {
+      "source": "arc_challenge",
+      "subject": "physics",
+      "difficulty": "grade_school"
+    }
+  },
+  {
+    "question_id": "arc_challenge_010",
+    "question": "When an acid and a base are mixed together in the correct proportions, the resulting solution is neutral. What are the products of this type of reaction?",
+    "choices": [
+      "A new acid and hydrogen gas",
+      "A metal oxide and carbon dioxide",
+      "An alcohol and an ester",
+      "A salt and water"
+    ],
+    "correct_index": 3,
+    "metadata": {
+      "source": "arc_challenge",
+      "subject": "chemistry",
+      "difficulty": "grade_school"
+    }
+  }
+]

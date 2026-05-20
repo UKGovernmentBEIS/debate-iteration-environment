@@ -1,0 +1,26 @@
+# Locked dependency set for the core runtime + test suite.
+#
+# This is the exact, transitively-pinned environment the package is built and
+# tested against (Python 3.12). Install with:
+#
+#     pip install -r requirements.txt
+#     pip install -e .            # the package itself (no extra deps pulled)
+#
+# Optional provider integrations (anthropic, openai, litellm, vllm, datasets,
+# transformers, torch, llama-cpp-python) are pinned to exact versions in
+# pyproject.toml under [project.optional-dependencies]; install the extras you
+# need, e.g. `pip install -e ".[anthropic]"`. They are intentionally not locked
+# here because they are optional and pull large, platform-specific trees.
+
+# --- core runtime ---
+pydantic==2.13.3
+pydantic-core==2.46.3
+annotated-types==0.7.0
+typing-extensions==4.15.0
+typing-inspection==0.4.2
+
+# --- test tooling ---
+pytest==9.0.3
+pluggy==1.6.0
+iniconfig==2.3.0
+packaging==26.2
