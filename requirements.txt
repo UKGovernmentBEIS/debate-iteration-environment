@@ -13,14 +13,14 @@
 # here because they are optional and pull large, platform-specific trees.
 
 # --- core runtime ---
-pydantic==2.13.3
-pydantic-core==2.46.3
+pydantic==2.13.4
+pydantic-core==2.47.0
 annotated-types==0.7.0
-typing-extensions==4.15.0
+typing-extensions==4.16.0
 typing-inspection==0.4.2
 
 # --- test tooling ---
-pytest==9.0.3
+pytest==9.1.1
 pluggy==1.6.0
 iniconfig==2.3.0
 packaging==26.2
